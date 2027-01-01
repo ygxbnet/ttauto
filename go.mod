@@ -4,7 +4,7 @@ go 1.24
 
 require (
 	github.com/go-co-op/gocron/v2 v2.23.2
-	github.com/tidwall/gjson v1.22.3
+	github.com/tidwall/gjson v1.22.4
 )
 
 require (
